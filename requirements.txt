@@ -2,28 +2,28 @@
 
 # Network Security
 python-nmap==0.7.1
-scapy==2.5.0
+scapy==2.7.0rc1
 netaddr==0.10.1
-dnspython==2.4.2
+dnspython==2.6.1
 pypcap==1.2.3
 
 # Web Security
-requests==2.31.0
-urllib3==2.0.7
+requests==2.33.0
+urllib3==2.6.3
 beautifulsoup4==4.12.2
 selenium==4.15.2
-aiohttp==3.9.1
+aiohttp==3.13.3
 
 # Cryptography & Security
-cryptography==41.0.7
-pycryptodome==3.19.0
-pyopenssl==23.3.0
-certifi==2023.11.17
+cryptography==46.0.5
+pycryptodome==3.19.1
+pyopenssl==26.0.0
+certifi==2024.7.4
 
 # Database & Storage
 sqlalchemy==2.0.23
 redis==5.0.1
-pymongo==4.6.0
+pymongo==4.6.3
 elasticsearch==8.11.0
 
 # Data Processing & Analysis
@@ -34,9 +34,9 @@ seaborn==0.13.0
 plotly==5.17.0
 
 # Machine Learning (Optional)
-scikit-learn==1.3.2
+scikit-learn==1.5.0
 tensorflow==2.15.0
-torch==2.1.1
+torch==2.8.0
 
 # Network Visualization
 networkx==3.2.1
@@ -44,30 +44,30 @@ graphviz==0.20.1
 pygraphviz==1.11
 
 # Reporting & Documentation
-jinja2==3.1.2
+jinja2==3.1.6
 markdown==3.5.1
 reportlab==4.0.7
 fpdf2==2.7.6
-weasyprint==60.2
+weasyprint==68.0
 
 # Configuration & Utilities
 pyyaml==6.0.1
 toml==0.10.2
 click==8.1.7
 rich==13.7.0
-tqdm==4.66.1
+tqdm==4.66.3
 
 # Testing & Development
 pytest==7.4.3
 pytest-cov==4.1.0
 pytest-asyncio==0.21.1
-black==23.11.0
+black==26.3.1
 flake8==6.1.0
 mypy==1.7.1
 
 # Cloud Security
 boto3==1.34.0
-azure-identity==1.15.0
+azure-identity==1.16.1
 azure-mgmt-resource==23.1.0
 google-cloud-security-center==1.26.0
 
@@ -98,7 +98,7 @@ lxml==4.9.3
 xmltodict==0.13.0
 
 # Image Processing
-pillow==10.1.0
+pillow==12.1.1
 opencv-python==4.8.1.78
 
 # PDF Processing
@@ -119,10 +119,10 @@ fabric==3.2.2
 
 # DNS Security
 dnslib==0.9.24
-dnspython==2.4.2
+dnspython==2.6.1
 
 # SSL/TLS Analysis
-pyopenssl==23.3.0
+pyopenssl==26.0.0
 ssl-checker==1.0.2
 
 # Vulnerability Databases
@@ -157,7 +157,7 @@ python-whois==0.8.0
 
 # Steganography
 stegano==0.11.2
-pillow==10.1.0
+pillow==12.1.1
 
 # Fuzzing
 boofuzz==0.4.2
